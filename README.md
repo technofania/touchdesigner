@@ -14,6 +14,12 @@ czytasz notatki od góry i zmieniasz parametry, żeby zobaczyć, co się dzieje.
 | [`Instancje_podstawy_github.toe`](Instancje_podstawy_github.toe) | **Instancing – podstawy** | jedna bryła narysowana setki razy: grid jako rozkład, pattern CHOP jako funkcja ruchu, tabela DAT jako lista pozycji, kolor i wielkość z TOPa |
 | [`instancje_github.toe`](instancje_github.toe) | **Instancing – dalej** | instancje sterowane obrazem (jasność piksela = głębokość), kolor z obrazu, analiza dźwięku |
 | [`OSC_ZIGSIM_github.toe`](OSC_ZIGSIM_github.toe) | **OSC – telefon steruje obrazem** | dane z czujników telefonu przez Wi-Fi, mapowanie zakresów, circle z feedbackiem (ślad, który się kręci i zmienia kolor), symetria z kalejdoskopu,  |
+| [`dane_API_github.toe`](dane_API_github.toe) | **Dane z API – pogoda steruje obrazem** | wczytanie danych z internetu toxem `data_reader` (Open-Meteo: temperatura, wiatr, zachmurzenie z ostatniego tygodnia), odtwarzanie ich w czasie `data_player`, mapowanie zakresów na kolor, wielkość i miękkość koła |
+
+## Przydatne toxy
+
+W folderze [`toxy`](toxy) są gotowe komponenty: czytnik danych z API i plików, odtwarzacz danych
+w czasie, przykład z instancjami i autozapis projektu. Opis w [`toxy/README.md`](toxy/README.md).
 
 ## OSC_ZIGSIM – konfiguracja telefonu
 
