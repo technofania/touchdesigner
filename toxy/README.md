@@ -27,6 +27,3 @@ data_reader  ->  data_player  ->  null  ->  select  ->  math (Range)  ->  parame
 3. **select** – wybierz jeden kanał, np. `temperature_2m`.
 4. **math** – na stronie Range przelicz zakres danych na zakres parametru, np. -5…25 °C na 0…1.
 5. Na końcu daj null i wpisz jego wartość w parametr, np. w Radius: `op('null1')[0]`.
-
-Dane bez klucza do poćwiczenia: Open-Meteo (pogoda), USGS (trzęsienia ziemi), NBP (kursy walut),
-IMGW (pomiary ze stacji), GUS BDL, Eurostat, World Bank, Arkusze Google udostępnione „każdy, kto ma link”.
